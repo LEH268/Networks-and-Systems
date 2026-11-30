@@ -1,0 +1,369 @@
+12-Nov-2026 14:05:34.540 general: notice: starting BIND 9.18.49-1~deb12u3-Debian (Extended Support Version) <id:>
+12-Nov-2026 14:05:34.548 general: notice: running on Linux x86_64 6.18.54.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct  6 19:13:07 UTC 2026
+12-Nov-2026 14:05:34.548 general: notice: built with  '--build=x86_64-linux-gnu' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/x86_64-linux-gnu' '--runstatedir=/run' '--disable-maintainer-mode' '--disable-dependency-tracking' '--libdir=/usr/lib/x86_64-linux-gnu' '--sysconfdir=/etc/bind' '--with-python=python3' '--localstatedir=/' '--enable-threads' '--enable-largefile' '--with-libtool' '--enable-shared' '--disable-static' '--with-gost=no' '--with-openssl=/usr' '--with-gssapi=yes' '--with-libidn2' '--with-json-c' '--with-lmdb=/usr' '--with-gnu-ld' '--with-maxminddb' '--with-atf=no' '--enable-ipv6' '--enable-rrl' '--enable-filter-aaaa' '--disable-native-pkcs11' '--enable-dnstap' 'build_alias=x86_64-linux-gnu' 'CFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/bind9-9.18.49=. -fstack-protector-strong -Wformat -Werror=format-security -fno-strict-aliasing -fno-delete-null-pointer-checks -DNO_VERSION_DATE -DDIG_SIGCHASE' 'LDFLAGS=-Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2'
+12-Nov-2026 14:05:34.556 general: notice: running as: named -4 -c testbed/named.conf.auth -L testbed/logs/named-auth.log
+12-Nov-2026 14:05:34.556 general: notice: compiled by GCC 12.2.0
+12-Nov-2026 14:05:34.556 general: notice: compiled with OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+12-Nov-2026 14:05:34.560 general: notice: linked to OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+12-Nov-2026 14:05:34.560 general: notice: compiled with libuv version: 1.44.2
+12-Nov-2026 14:05:34.560 general: notice: linked to libuv version: 1.44.2
+12-Nov-2026 14:05:34.560 general: notice: compiled with libxml2 version: 2.9.14
+12-Nov-2026 14:05:34.560 general: notice: linked to libxml2 version: 20914
+12-Nov-2026 14:05:34.564 general: notice: compiled with json-c version: 0.16
+12-Nov-2026 14:05:34.564 general: notice: linked to json-c version: 0.16
+12-Nov-2026 14:05:34.564 general: notice: compiled with zlib version: 1.2.13
+12-Nov-2026 14:05:34.564 general: notice: linked to zlib version: 1.2.13
+12-Nov-2026 14:05:34.568 general: notice: ----------------------------------------------------
+12-Nov-2026 14:05:34.568 general: notice: BIND 9 is maintained by Internet Systems Consortium,
+12-Nov-2026 14:05:34.568 general: notice: Inc. (ISC), a non-profit 501(c)(3) public-benefit 
+12-Nov-2026 14:05:34.568 general: notice: corporation.  Support and training for BIND 9 are 
+12-Nov-2026 14:05:34.572 general: notice: available at https://www.isc.org/support
+12-Nov-2026 14:05:34.572 general: notice: ----------------------------------------------------
+12-Nov-2026 14:05:34.572 general: info: found 12 CPUs, using 12 worker threads
+12-Nov-2026 14:05:34.572 general: info: using 12 UDP listeners per interface
+12-Nov-2026 14:05:34.604 general: notice: DNSSEC algorithms: RSASHA1 NSEC3RSASHA1 RSASHA256 RSASHA512 ECDSAP256SHA256 ECDSAP384SHA384 ED25519 ED448
+12-Nov-2026 14:05:34.608 general: notice: DS algorithms: SHA-1 SHA-256 SHA-384
+12-Nov-2026 14:05:34.608 general: notice: HMAC algorithms: HMAC-MD5 HMAC-SHA1 HMAC-SHA224 HMAC-SHA256 HMAC-SHA384 HMAC-SHA512
+12-Nov-2026 14:05:34.608 general: notice: TKEY mode 2 support (Diffie-Hellman): yes
+12-Nov-2026 14:05:34.612 general: notice: TKEY mode 3 support (GSS-API): yes
+12-Nov-2026 14:05:34.616 general: info: the initial working directory is '/workspace'
+12-Nov-2026 14:05:34.616 general: info: loading configuration from '/workspace/testbed/named.conf.auth'
+12-Nov-2026 14:05:34.620 general: info: the working directory is now '/workspace/testbed'
+12-Nov-2026 14:05:34.620 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+12-Nov-2026 14:05:34.624 general: info: looking for GeoIP2 databases in '/usr/share/GeoIP'
+12-Nov-2026 14:05:34.624 general: info: using default UDP/IPv4 port range: [32768, 60999]
+12-Nov-2026 14:05:34.628 network: info: listening on IPv4 interface auth-eth0, 10.0.2.2#53
+12-Nov-2026 14:05:34.656 general: info: generating session key for dynamic DNS
+12-Nov-2026 14:05:34.660 general: info: sizing zone task pool based on 3 zones
+12-Nov-2026 14:05:34.676 general: info: set up managed keys zone for view _default, file 'managed-keys.bind'
+12-Nov-2026 14:05:34.692 general: info: configuring command channel from '/etc/bind/rndc.key'
+12-Nov-2026 14:05:34.696 config: error: open: /etc/bind/rndc.key: permission denied
+12-Nov-2026 14:05:34.696 general: notice: command channel listening on 127.0.0.1#953
+15-Nov-2026 15:49:16.223 general: notice: starting BIND 9.18.49-1~deb12u3-Debian (Extended Support Version) <id:>
+15-Nov-2026 15:49:16.235 general: notice: running on Linux x86_64 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026
+15-Nov-2026 15:49:16.235 general: notice: built with  '--build=x86_64-linux-gnu' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/x86_64-linux-gnu' '--runstatedir=/run' '--disable-maintainer-mode' '--disable-dependency-tracking' '--libdir=/usr/lib/x86_64-linux-gnu' '--sysconfdir=/etc/bind' '--with-python=python3' '--localstatedir=/' '--enable-threads' '--enable-largefile' '--with-libtool' '--enable-shared' '--disable-static' '--with-gost=no' '--with-openssl=/usr' '--with-gssapi=yes' '--with-libidn2' '--with-json-c' '--with-lmdb=/usr' '--with-gnu-ld' '--with-maxminddb' '--with-atf=no' '--enable-ipv6' '--enable-rrl' '--enable-filter-aaaa' '--disable-native-pkcs11' '--enable-dnstap' 'build_alias=x86_64-linux-gnu' 'CFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/bind9-9.18.49=. -fstack-protector-strong -Wformat -Werror=format-security -fno-strict-aliasing -fno-delete-null-pointer-checks -DNO_VERSION_DATE -DDIG_SIGCHASE' 'LDFLAGS=-Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2'
+15-Nov-2026 15:49:16.239 general: notice: running as: named -4 -c testbed/named.conf.auth -L testbed/logs/named-auth.log
+15-Nov-2026 15:49:16.239 general: notice: compiled by GCC 12.2.0
+15-Nov-2026 15:49:16.239 general: notice: compiled with OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+15-Nov-2026 15:49:16.243 general: notice: linked to OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+15-Nov-2026 15:49:16.243 general: notice: compiled with libuv version: 1.44.2
+15-Nov-2026 15:49:16.243 general: notice: linked to libuv version: 1.44.2
+15-Nov-2026 15:49:16.247 general: notice: compiled with libxml2 version: 2.9.14
+15-Nov-2026 15:49:16.247 general: notice: linked to libxml2 version: 20914
+15-Nov-2026 15:49:16.247 general: notice: compiled with json-c version: 0.16
+15-Nov-2026 15:49:16.251 general: notice: linked to json-c version: 0.16
+15-Nov-2026 15:49:16.251 general: notice: compiled with zlib version: 1.2.13
+15-Nov-2026 15:49:16.255 general: notice: linked to zlib version: 1.2.13
+15-Nov-2026 15:49:16.255 general: notice: ----------------------------------------------------
+15-Nov-2026 15:49:16.259 general: notice: BIND 9 is maintained by Internet Systems Consortium,
+15-Nov-2026 15:49:16.259 general: notice: Inc. (ISC), a non-profit 501(c)(3) public-benefit 
+15-Nov-2026 15:49:16.267 general: notice: corporation.  Support and training for BIND 9 are 
+15-Nov-2026 15:49:16.267 general: notice: available at https://www.isc.org/support
+15-Nov-2026 15:49:16.267 general: notice: ----------------------------------------------------
+15-Nov-2026 15:49:16.271 general: info: found 12 CPUs, using 12 worker threads
+15-Nov-2026 15:49:16.271 general: info: using 12 UDP listeners per interface
+15-Nov-2026 15:49:16.331 general: notice: DNSSEC algorithms: RSASHA1 NSEC3RSASHA1 RSASHA256 RSASHA512 ECDSAP256SHA256 ECDSAP384SHA384 ED25519 ED448
+15-Nov-2026 15:49:16.331 general: notice: DS algorithms: SHA-1 SHA-256 SHA-384
+15-Nov-2026 15:49:16.331 general: notice: HMAC algorithms: HMAC-MD5 HMAC-SHA1 HMAC-SHA224 HMAC-SHA256 HMAC-SHA384 HMAC-SHA512
+15-Nov-2026 15:49:16.331 general: notice: TKEY mode 2 support (Diffie-Hellman): yes
+15-Nov-2026 15:49:16.335 general: notice: TKEY mode 3 support (GSS-API): yes
+15-Nov-2026 15:49:16.339 general: info: the initial working directory is '/workspace'
+15-Nov-2026 15:49:16.339 general: info: loading configuration from '/workspace/testbed/named.conf.auth'
+15-Nov-2026 15:49:16.367 general: info: the working directory is now '/workspace/testbed'
+15-Nov-2026 15:49:16.371 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+15-Nov-2026 15:49:16.379 general: info: looking for GeoIP2 databases in '/usr/share/GeoIP'
+15-Nov-2026 15:49:16.379 general: info: using default UDP/IPv4 port range: [32768, 60999]
+15-Nov-2026 15:49:16.383 network: info: listening on IPv4 interface auth-eth0, 10.0.2.2#53
+15-Nov-2026 15:49:16.419 general: info: generating session key for dynamic DNS
+15-Nov-2026 15:49:16.423 general: info: sizing zone task pool based on 3 zones
+15-Nov-2026 15:49:16.439 general: info: set up managed keys zone for view _default, file 'managed-keys.bind'
+15-Nov-2026 15:49:16.455 general: info: configuring command channel from '/etc/bind/rndc.key'
+15-Nov-2026 15:49:16.459 config: error: open: /etc/bind/rndc.key: permission denied
+15-Nov-2026 15:49:16.459 general: notice: command channel listening on 127.0.0.1#953
+15-Nov-2026 15:59:06.218 general: notice: starting BIND 9.18.49-1~deb12u3-Debian (Extended Support Version) <id:>
+15-Nov-2026 15:59:06.226 general: notice: running on Linux x86_64 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026
+15-Nov-2026 15:59:06.226 general: notice: built with  '--build=x86_64-linux-gnu' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/x86_64-linux-gnu' '--runstatedir=/run' '--disable-maintainer-mode' '--disable-dependency-tracking' '--libdir=/usr/lib/x86_64-linux-gnu' '--sysconfdir=/etc/bind' '--with-python=python3' '--localstatedir=/' '--enable-threads' '--enable-largefile' '--with-libtool' '--enable-shared' '--disable-static' '--with-gost=no' '--with-openssl=/usr' '--with-gssapi=yes' '--with-libidn2' '--with-json-c' '--with-lmdb=/usr' '--with-gnu-ld' '--with-maxminddb' '--with-atf=no' '--enable-ipv6' '--enable-rrl' '--enable-filter-aaaa' '--disable-native-pkcs11' '--enable-dnstap' 'build_alias=x86_64-linux-gnu' 'CFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/bind9-9.18.49=. -fstack-protector-strong -Wformat -Werror=format-security -fno-strict-aliasing -fno-delete-null-pointer-checks -DNO_VERSION_DATE -DDIG_SIGCHASE' 'LDFLAGS=-Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2'
+15-Nov-2026 15:59:06.230 general: notice: running as: named -4 -c testbed/named.conf.auth -L testbed/logs/named-auth.log
+15-Nov-2026 15:59:06.230 general: notice: compiled by GCC 12.2.0
+15-Nov-2026 15:59:06.230 general: notice: compiled with OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+15-Nov-2026 15:59:06.230 general: notice: linked to OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+15-Nov-2026 15:59:06.234 general: notice: compiled with libuv version: 1.44.2
+15-Nov-2026 15:59:06.234 general: notice: linked to libuv version: 1.44.2
+15-Nov-2026 15:59:06.234 general: notice: compiled with libxml2 version: 2.9.14
+15-Nov-2026 15:59:06.238 general: notice: linked to libxml2 version: 20914
+15-Nov-2026 15:59:06.238 general: notice: compiled with json-c version: 0.16
+15-Nov-2026 15:59:06.238 general: notice: linked to json-c version: 0.16
+15-Nov-2026 15:59:06.238 general: notice: compiled with zlib version: 1.2.13
+15-Nov-2026 15:59:06.242 general: notice: linked to zlib version: 1.2.13
+15-Nov-2026 15:59:06.242 general: notice: ----------------------------------------------------
+15-Nov-2026 15:59:06.242 general: notice: BIND 9 is maintained by Internet Systems Consortium,
+15-Nov-2026 15:59:06.242 general: notice: Inc. (ISC), a non-profit 501(c)(3) public-benefit 
+15-Nov-2026 15:59:06.246 general: notice: corporation.  Support and training for BIND 9 are 
+15-Nov-2026 15:59:06.246 general: notice: available at https://www.isc.org/support
+15-Nov-2026 15:59:06.246 general: notice: ----------------------------------------------------
+15-Nov-2026 15:59:06.246 general: info: found 12 CPUs, using 12 worker threads
+15-Nov-2026 15:59:06.250 general: info: using 12 UDP listeners per interface
+15-Nov-2026 15:59:06.278 general: notice: DNSSEC algorithms: RSASHA1 NSEC3RSASHA1 RSASHA256 RSASHA512 ECDSAP256SHA256 ECDSAP384SHA384 ED25519 ED448
+15-Nov-2026 15:59:06.278 general: notice: DS algorithms: SHA-1 SHA-256 SHA-384
+15-Nov-2026 15:59:06.278 general: notice: HMAC algorithms: HMAC-MD5 HMAC-SHA1 HMAC-SHA224 HMAC-SHA256 HMAC-SHA384 HMAC-SHA512
+15-Nov-2026 15:59:06.282 general: notice: TKEY mode 2 support (Diffie-Hellman): yes
+15-Nov-2026 15:59:06.282 general: notice: TKEY mode 3 support (GSS-API): yes
+15-Nov-2026 15:59:06.286 general: info: the initial working directory is '/workspace'
+15-Nov-2026 15:59:06.290 general: info: loading configuration from '/workspace/testbed/named.conf.auth'
+15-Nov-2026 15:59:06.294 general: info: the working directory is now '/workspace/testbed'
+15-Nov-2026 15:59:06.294 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+15-Nov-2026 15:59:06.298 general: info: looking for GeoIP2 databases in '/usr/share/GeoIP'
+15-Nov-2026 15:59:06.302 general: info: using default UDP/IPv4 port range: [32768, 60999]
+15-Nov-2026 15:59:06.302 network: info: listening on IPv4 interface auth-eth0, 10.0.2.2#53
+15-Nov-2026 15:59:06.338 general: info: generating session key for dynamic DNS
+15-Nov-2026 15:59:06.342 general: info: sizing zone task pool based on 3 zones
+15-Nov-2026 15:59:06.366 general: info: set up managed keys zone for view _default, file 'managed-keys.bind'
+15-Nov-2026 15:59:06.390 general: info: configuring command channel from '/etc/bind/rndc.key'
+15-Nov-2026 15:59:06.390 config: error: open: /etc/bind/rndc.key: permission denied
+15-Nov-2026 15:59:06.394 general: notice: command channel listening on 127.0.0.1#953
+28-Nov-2026 17:58:27.259 general: notice: starting BIND 9.18.49-1~deb12u3-Debian (Extended Support Version) <id:>
+28-Nov-2026 17:58:27.275 general: notice: running on Linux x86_64 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026
+28-Nov-2026 17:58:27.279 general: notice: built with  '--build=x86_64-linux-gnu' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/x86_64-linux-gnu' '--runstatedir=/run' '--disable-maintainer-mode' '--disable-dependency-tracking' '--libdir=/usr/lib/x86_64-linux-gnu' '--sysconfdir=/etc/bind' '--with-python=python3' '--localstatedir=/' '--enable-threads' '--enable-largefile' '--with-libtool' '--enable-shared' '--disable-static' '--with-gost=no' '--with-openssl=/usr' '--with-gssapi=yes' '--with-libidn2' '--with-json-c' '--with-lmdb=/usr' '--with-gnu-ld' '--with-maxminddb' '--with-atf=no' '--enable-ipv6' '--enable-rrl' '--enable-filter-aaaa' '--disable-native-pkcs11' '--enable-dnstap' 'build_alias=x86_64-linux-gnu' 'CFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/bind9-9.18.49=. -fstack-protector-strong -Wformat -Werror=format-security -fno-strict-aliasing -fno-delete-null-pointer-checks -DNO_VERSION_DATE -DDIG_SIGCHASE' 'LDFLAGS=-Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2'
+28-Nov-2026 17:58:27.279 general: notice: running as: named -4 -c testbed/named.conf.auth -L testbed/logs/named-auth.log
+28-Nov-2026 17:58:27.279 general: notice: compiled by GCC 12.2.0
+28-Nov-2026 17:58:27.283 general: notice: compiled with OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+28-Nov-2026 17:58:27.283 general: notice: linked to OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+28-Nov-2026 17:58:27.287 general: notice: compiled with libuv version: 1.44.2
+28-Nov-2026 17:58:27.287 general: notice: linked to libuv version: 1.44.2
+28-Nov-2026 17:58:27.287 general: notice: compiled with libxml2 version: 2.9.14
+28-Nov-2026 17:58:27.287 general: notice: linked to libxml2 version: 20914
+28-Nov-2026 17:58:27.291 general: notice: compiled with json-c version: 0.16
+28-Nov-2026 17:58:27.291 general: notice: linked to json-c version: 0.16
+28-Nov-2026 17:58:27.291 general: notice: compiled with zlib version: 1.2.13
+28-Nov-2026 17:58:27.291 general: notice: linked to zlib version: 1.2.13
+28-Nov-2026 17:58:27.295 general: notice: ----------------------------------------------------
+28-Nov-2026 17:58:27.295 general: notice: BIND 9 is maintained by Internet Systems Consortium,
+28-Nov-2026 17:58:27.295 general: notice: Inc. (ISC), a non-profit 501(c)(3) public-benefit 
+28-Nov-2026 17:58:27.295 general: notice: corporation.  Support and training for BIND 9 are 
+28-Nov-2026 17:58:27.299 general: notice: available at https://www.isc.org/support
+28-Nov-2026 17:58:27.299 general: notice: ----------------------------------------------------
+28-Nov-2026 17:58:27.299 general: info: found 12 CPUs, using 12 worker threads
+28-Nov-2026 17:58:27.299 general: info: using 12 UDP listeners per interface
+28-Nov-2026 17:58:27.323 general: notice: DNSSEC algorithms: RSASHA1 NSEC3RSASHA1 RSASHA256 RSASHA512 ECDSAP256SHA256 ECDSAP384SHA384 ED25519 ED448
+28-Nov-2026 17:58:27.327 general: notice: DS algorithms: SHA-1 SHA-256 SHA-384
+28-Nov-2026 17:58:27.327 general: notice: HMAC algorithms: HMAC-MD5 HMAC-SHA1 HMAC-SHA224 HMAC-SHA256 HMAC-SHA384 HMAC-SHA512
+28-Nov-2026 17:58:27.327 general: notice: TKEY mode 2 support (Diffie-Hellman): yes
+28-Nov-2026 17:58:27.331 general: notice: TKEY mode 3 support (GSS-API): yes
+28-Nov-2026 17:58:27.335 general: info: the initial working directory is '/workspace'
+28-Nov-2026 17:58:27.335 general: info: loading configuration from '/workspace/testbed/named.conf.auth'
+28-Nov-2026 17:58:27.351 general: info: the working directory is now '/workspace/testbed'
+28-Nov-2026 17:58:27.355 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+28-Nov-2026 17:58:27.355 general: info: looking for GeoIP2 databases in '/usr/share/GeoIP'
+28-Nov-2026 17:58:27.359 general: info: using default UDP/IPv4 port range: [32768, 60999]
+28-Nov-2026 17:58:27.359 network: info: listening on IPv4 interface auth-eth0, 10.0.2.2#53
+28-Nov-2026 17:58:27.391 general: info: generating session key for dynamic DNS
+28-Nov-2026 17:58:27.395 general: info: sizing zone task pool based on 3 zones
+28-Nov-2026 17:58:27.415 general: info: set up managed keys zone for view _default, file 'managed-keys.bind'
+28-Nov-2026 17:58:27.443 general: info: configuring command channel from '/etc/bind/rndc.key'
+28-Nov-2026 17:58:27.443 config: error: open: /etc/bind/rndc.key: permission denied
+28-Nov-2026 17:58:27.447 general: notice: command channel listening on 127.0.0.1#953
+28-Nov-2026 18:05:00.225 general: notice: starting BIND 9.18.49-1~deb12u3-Debian (Extended Support Version) <id:>
+28-Nov-2026 18:05:00.237 general: notice: running on Linux x86_64 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026
+28-Nov-2026 18:05:00.241 general: notice: built with  '--build=x86_64-linux-gnu' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/x86_64-linux-gnu' '--runstatedir=/run' '--disable-maintainer-mode' '--disable-dependency-tracking' '--libdir=/usr/lib/x86_64-linux-gnu' '--sysconfdir=/etc/bind' '--with-python=python3' '--localstatedir=/' '--enable-threads' '--enable-largefile' '--with-libtool' '--enable-shared' '--disable-static' '--with-gost=no' '--with-openssl=/usr' '--with-gssapi=yes' '--with-libidn2' '--with-json-c' '--with-lmdb=/usr' '--with-gnu-ld' '--with-maxminddb' '--with-atf=no' '--enable-ipv6' '--enable-rrl' '--enable-filter-aaaa' '--disable-native-pkcs11' '--enable-dnstap' 'build_alias=x86_64-linux-gnu' 'CFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/bind9-9.18.49=. -fstack-protector-strong -Wformat -Werror=format-security -fno-strict-aliasing -fno-delete-null-pointer-checks -DNO_VERSION_DATE -DDIG_SIGCHASE' 'LDFLAGS=-Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2'
+28-Nov-2026 18:05:00.241 general: notice: running as: named -4 -c testbed/named.conf.auth -L testbed/logs/named-auth.log
+28-Nov-2026 18:05:00.241 general: notice: compiled by GCC 12.2.0
+28-Nov-2026 18:05:00.245 general: notice: compiled with OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+28-Nov-2026 18:05:00.245 general: notice: linked to OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+28-Nov-2026 18:05:00.245 general: notice: compiled with libuv version: 1.44.2
+28-Nov-2026 18:05:00.245 general: notice: linked to libuv version: 1.44.2
+28-Nov-2026 18:05:00.245 general: notice: compiled with libxml2 version: 2.9.14
+28-Nov-2026 18:05:00.249 general: notice: linked to libxml2 version: 20914
+28-Nov-2026 18:05:00.249 general: notice: compiled with json-c version: 0.16
+28-Nov-2026 18:05:00.249 general: notice: linked to json-c version: 0.16
+28-Nov-2026 18:05:00.249 general: notice: compiled with zlib version: 1.2.13
+28-Nov-2026 18:05:00.249 general: notice: linked to zlib version: 1.2.13
+28-Nov-2026 18:05:00.253 general: notice: ----------------------------------------------------
+28-Nov-2026 18:05:00.253 general: notice: BIND 9 is maintained by Internet Systems Consortium,
+28-Nov-2026 18:05:00.253 general: notice: Inc. (ISC), a non-profit 501(c)(3) public-benefit 
+28-Nov-2026 18:05:00.253 general: notice: corporation.  Support and training for BIND 9 are 
+28-Nov-2026 18:05:00.253 general: notice: available at https://www.isc.org/support
+28-Nov-2026 18:05:00.257 general: notice: ----------------------------------------------------
+28-Nov-2026 18:05:00.257 general: info: found 12 CPUs, using 12 worker threads
+28-Nov-2026 18:05:00.257 general: info: using 12 UDP listeners per interface
+28-Nov-2026 18:05:00.293 general: notice: DNSSEC algorithms: RSASHA1 NSEC3RSASHA1 RSASHA256 RSASHA512 ECDSAP256SHA256 ECDSAP384SHA384 ED25519 ED448
+28-Nov-2026 18:05:00.297 general: notice: DS algorithms: SHA-1 SHA-256 SHA-384
+28-Nov-2026 18:05:00.297 general: notice: HMAC algorithms: HMAC-MD5 HMAC-SHA1 HMAC-SHA224 HMAC-SHA256 HMAC-SHA384 HMAC-SHA512
+28-Nov-2026 18:05:00.297 general: notice: TKEY mode 2 support (Diffie-Hellman): yes
+28-Nov-2026 18:05:00.297 general: notice: TKEY mode 3 support (GSS-API): yes
+28-Nov-2026 18:05:00.301 general: info: the initial working directory is '/workspace'
+28-Nov-2026 18:05:00.301 general: info: loading configuration from '/workspace/testbed/named.conf.auth'
+28-Nov-2026 18:05:00.305 general: info: the working directory is now '/workspace/testbed'
+28-Nov-2026 18:05:00.309 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+28-Nov-2026 18:05:00.313 general: info: looking for GeoIP2 databases in '/usr/share/GeoIP'
+28-Nov-2026 18:05:00.313 general: info: using default UDP/IPv4 port range: [32768, 60999]
+28-Nov-2026 18:05:00.313 network: info: listening on IPv4 interface auth-eth0, 10.0.2.2#53
+28-Nov-2026 18:05:00.349 general: info: generating session key for dynamic DNS
+28-Nov-2026 18:05:00.353 general: info: sizing zone task pool based on 3 zones
+28-Nov-2026 18:05:00.369 general: info: set up managed keys zone for view _default, file 'managed-keys.bind'
+28-Nov-2026 18:05:00.397 general: info: configuring command channel from '/etc/bind/rndc.key'
+28-Nov-2026 18:05:00.401 config: error: open: /etc/bind/rndc.key: permission denied
+28-Nov-2026 18:05:00.401 general: notice: command channel listening on 127.0.0.1#953
+28-Nov-2026 18:08:17.576 general: notice: starting BIND 9.18.49-1~deb12u3-Debian (Extended Support Version) <id:>
+28-Nov-2026 18:08:17.588 general: notice: running on Linux x86_64 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026
+28-Nov-2026 18:08:17.588 general: notice: built with  '--build=x86_64-linux-gnu' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/x86_64-linux-gnu' '--runstatedir=/run' '--disable-maintainer-mode' '--disable-dependency-tracking' '--libdir=/usr/lib/x86_64-linux-gnu' '--sysconfdir=/etc/bind' '--with-python=python3' '--localstatedir=/' '--enable-threads' '--enable-largefile' '--with-libtool' '--enable-shared' '--disable-static' '--with-gost=no' '--with-openssl=/usr' '--with-gssapi=yes' '--with-libidn2' '--with-json-c' '--with-lmdb=/usr' '--with-gnu-ld' '--with-maxminddb' '--with-atf=no' '--enable-ipv6' '--enable-rrl' '--enable-filter-aaaa' '--disable-native-pkcs11' '--enable-dnstap' 'build_alias=x86_64-linux-gnu' 'CFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/bind9-9.18.49=. -fstack-protector-strong -Wformat -Werror=format-security -fno-strict-aliasing -fno-delete-null-pointer-checks -DNO_VERSION_DATE -DDIG_SIGCHASE' 'LDFLAGS=-Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2'
+28-Nov-2026 18:08:17.588 general: notice: running as: named -4 -c testbed/named.conf.auth -L testbed/logs/named-auth.log
+28-Nov-2026 18:08:17.592 general: notice: compiled by GCC 12.2.0
+28-Nov-2026 18:08:17.592 general: notice: compiled with OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+28-Nov-2026 18:08:17.592 general: notice: linked to OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+28-Nov-2026 18:08:17.592 general: notice: compiled with libuv version: 1.44.2
+28-Nov-2026 18:08:17.592 general: notice: linked to libuv version: 1.44.2
+28-Nov-2026 18:08:17.596 general: notice: compiled with libxml2 version: 2.9.14
+28-Nov-2026 18:08:17.596 general: notice: linked to libxml2 version: 20914
+28-Nov-2026 18:08:17.596 general: notice: compiled with json-c version: 0.16
+28-Nov-2026 18:08:17.596 general: notice: linked to json-c version: 0.16
+28-Nov-2026 18:08:17.596 general: notice: compiled with zlib version: 1.2.13
+28-Nov-2026 18:08:17.600 general: notice: linked to zlib version: 1.2.13
+28-Nov-2026 18:08:17.600 general: notice: ----------------------------------------------------
+28-Nov-2026 18:08:17.600 general: notice: BIND 9 is maintained by Internet Systems Consortium,
+28-Nov-2026 18:08:17.600 general: notice: Inc. (ISC), a non-profit 501(c)(3) public-benefit 
+28-Nov-2026 18:08:17.600 general: notice: corporation.  Support and training for BIND 9 are 
+28-Nov-2026 18:08:17.604 general: notice: available at https://www.isc.org/support
+28-Nov-2026 18:08:17.604 general: notice: ----------------------------------------------------
+28-Nov-2026 18:08:17.604 general: info: found 12 CPUs, using 12 worker threads
+28-Nov-2026 18:08:17.604 general: info: using 12 UDP listeners per interface
+28-Nov-2026 18:08:17.632 general: notice: DNSSEC algorithms: RSASHA1 NSEC3RSASHA1 RSASHA256 RSASHA512 ECDSAP256SHA256 ECDSAP384SHA384 ED25519 ED448
+28-Nov-2026 18:08:17.632 general: notice: DS algorithms: SHA-1 SHA-256 SHA-384
+28-Nov-2026 18:08:17.632 general: notice: HMAC algorithms: HMAC-MD5 HMAC-SHA1 HMAC-SHA224 HMAC-SHA256 HMAC-SHA384 HMAC-SHA512
+28-Nov-2026 18:08:17.636 general: notice: TKEY mode 2 support (Diffie-Hellman): yes
+28-Nov-2026 18:08:17.636 general: notice: TKEY mode 3 support (GSS-API): yes
+28-Nov-2026 18:08:17.640 general: info: the initial working directory is '/workspace'
+28-Nov-2026 18:08:17.640 general: info: loading configuration from '/workspace/testbed/named.conf.auth'
+28-Nov-2026 18:08:17.644 general: info: the working directory is now '/workspace/testbed'
+28-Nov-2026 18:08:17.648 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+28-Nov-2026 18:08:17.648 general: info: looking for GeoIP2 databases in '/usr/share/GeoIP'
+28-Nov-2026 18:08:17.652 general: info: using default UDP/IPv4 port range: [32768, 60999]
+28-Nov-2026 18:08:17.652 network: info: listening on IPv4 interface auth-eth0, 10.0.2.2#53
+28-Nov-2026 18:08:17.676 general: info: generating session key for dynamic DNS
+28-Nov-2026 18:08:17.680 general: info: sizing zone task pool based on 3 zones
+28-Nov-2026 18:08:17.692 general: info: set up managed keys zone for view _default, file 'managed-keys.bind'
+28-Nov-2026 18:08:17.712 general: info: configuring command channel from '/etc/bind/rndc.key'
+28-Nov-2026 18:08:17.712 config: error: open: /etc/bind/rndc.key: permission denied
+28-Nov-2026 18:08:17.716 general: notice: command channel listening on 127.0.0.1#953
+28-Nov-2026 19:17:35.866 general: notice: starting BIND 9.18.49-1~deb12u3-Debian (Extended Support Version) <id:>
+28-Nov-2026 19:17:35.878 general: notice: running on Linux x86_64 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026
+28-Nov-2026 19:17:35.882 general: notice: built with  '--build=x86_64-linux-gnu' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/x86_64-linux-gnu' '--runstatedir=/run' '--disable-maintainer-mode' '--disable-dependency-tracking' '--libdir=/usr/lib/x86_64-linux-gnu' '--sysconfdir=/etc/bind' '--with-python=python3' '--localstatedir=/' '--enable-threads' '--enable-largefile' '--with-libtool' '--enable-shared' '--disable-static' '--with-gost=no' '--with-openssl=/usr' '--with-gssapi=yes' '--with-libidn2' '--with-json-c' '--with-lmdb=/usr' '--with-gnu-ld' '--with-maxminddb' '--with-atf=no' '--enable-ipv6' '--enable-rrl' '--enable-filter-aaaa' '--disable-native-pkcs11' '--enable-dnstap' 'build_alias=x86_64-linux-gnu' 'CFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/bind9-9.18.49=. -fstack-protector-strong -Wformat -Werror=format-security -fno-strict-aliasing -fno-delete-null-pointer-checks -DNO_VERSION_DATE -DDIG_SIGCHASE' 'LDFLAGS=-Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2'
+28-Nov-2026 19:17:35.890 general: notice: running as: named -4 -c testbed/named.conf.auth -L testbed/logs/named-auth.log
+28-Nov-2026 19:17:35.890 general: notice: compiled by GCC 12.2.0
+28-Nov-2026 19:17:35.894 general: notice: compiled with OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+28-Nov-2026 19:17:35.894 general: notice: linked to OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+28-Nov-2026 19:17:35.898 general: notice: compiled with libuv version: 1.44.2
+28-Nov-2026 19:17:35.898 general: notice: linked to libuv version: 1.44.2
+28-Nov-2026 19:17:35.902 general: notice: compiled with libxml2 version: 2.9.14
+28-Nov-2026 19:17:35.902 general: notice: linked to libxml2 version: 20914
+28-Nov-2026 19:17:35.906 general: notice: compiled with json-c version: 0.16
+28-Nov-2026 19:17:35.906 general: notice: linked to json-c version: 0.16
+28-Nov-2026 19:17:35.910 general: notice: compiled with zlib version: 1.2.13
+28-Nov-2026 19:17:35.914 general: notice: linked to zlib version: 1.2.13
+28-Nov-2026 19:17:35.914 general: notice: ----------------------------------------------------
+28-Nov-2026 19:17:35.914 general: notice: BIND 9 is maintained by Internet Systems Consortium,
+28-Nov-2026 19:17:35.914 general: notice: Inc. (ISC), a non-profit 501(c)(3) public-benefit 
+28-Nov-2026 19:17:35.918 general: notice: corporation.  Support and training for BIND 9 are 
+28-Nov-2026 19:17:35.918 general: notice: available at https://www.isc.org/support
+28-Nov-2026 19:17:35.918 general: notice: ----------------------------------------------------
+28-Nov-2026 19:17:35.922 general: info: found 12 CPUs, using 12 worker threads
+28-Nov-2026 19:17:35.922 general: info: using 12 UDP listeners per interface
+28-Nov-2026 19:17:35.970 general: notice: DNSSEC algorithms: RSASHA1 NSEC3RSASHA1 RSASHA256 RSASHA512 ECDSAP256SHA256 ECDSAP384SHA384 ED25519 ED448
+28-Nov-2026 19:17:35.974 general: notice: DS algorithms: SHA-1 SHA-256 SHA-384
+28-Nov-2026 19:17:35.974 general: notice: HMAC algorithms: HMAC-MD5 HMAC-SHA1 HMAC-SHA224 HMAC-SHA256 HMAC-SHA384 HMAC-SHA512
+28-Nov-2026 19:17:35.978 general: notice: TKEY mode 2 support (Diffie-Hellman): yes
+28-Nov-2026 19:17:35.978 general: notice: TKEY mode 3 support (GSS-API): yes
+28-Nov-2026 19:17:35.982 general: info: the initial working directory is '/workspace'
+28-Nov-2026 19:17:35.982 general: info: loading configuration from '/workspace/testbed/named.conf.auth'
+28-Nov-2026 19:17:35.990 general: info: the working directory is now '/workspace/testbed'
+28-Nov-2026 19:17:35.990 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+28-Nov-2026 19:17:35.994 general: info: looking for GeoIP2 databases in '/usr/share/GeoIP'
+28-Nov-2026 19:17:35.994 general: info: using default UDP/IPv4 port range: [32768, 60999]
+28-Nov-2026 19:17:35.998 network: info: listening on IPv4 interface auth-eth0, 10.0.2.2#53
+28-Nov-2026 19:17:36.030 general: info: generating session key for dynamic DNS
+28-Nov-2026 19:17:36.034 general: info: sizing zone task pool based on 3 zones
+28-Nov-2026 19:17:36.058 general: info: set up managed keys zone for view _default, file 'managed-keys.bind'
+28-Nov-2026 19:17:36.114 general: info: configuring command channel from '/etc/bind/rndc.key'
+28-Nov-2026 19:17:36.114 config: error: open: /etc/bind/rndc.key: permission denied
+28-Nov-2026 19:17:36.118 general: notice: command channel listening on 127.0.0.1#953
+29-Nov-2026 18:58:06.937 general: notice: starting BIND 9.18.49-1~deb12u3-Debian (Extended Support Version) <id:>
+29-Nov-2026 18:58:06.949 general: notice: running on Linux x86_64 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026
+29-Nov-2026 18:58:06.949 general: notice: built with  '--build=x86_64-linux-gnu' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/x86_64-linux-gnu' '--runstatedir=/run' '--disable-maintainer-mode' '--disable-dependency-tracking' '--libdir=/usr/lib/x86_64-linux-gnu' '--sysconfdir=/etc/bind' '--with-python=python3' '--localstatedir=/' '--enable-threads' '--enable-largefile' '--with-libtool' '--enable-shared' '--disable-static' '--with-gost=no' '--with-openssl=/usr' '--with-gssapi=yes' '--with-libidn2' '--with-json-c' '--with-lmdb=/usr' '--with-gnu-ld' '--with-maxminddb' '--with-atf=no' '--enable-ipv6' '--enable-rrl' '--enable-filter-aaaa' '--disable-native-pkcs11' '--enable-dnstap' 'build_alias=x86_64-linux-gnu' 'CFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/bind9-9.18.49=. -fstack-protector-strong -Wformat -Werror=format-security -fno-strict-aliasing -fno-delete-null-pointer-checks -DNO_VERSION_DATE -DDIG_SIGCHASE' 'LDFLAGS=-Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2'
+29-Nov-2026 18:58:06.953 general: notice: running as: named -4 -c testbed/named.conf.auth -L testbed/logs/named-auth.log
+29-Nov-2026 18:58:06.953 general: notice: compiled by GCC 12.2.0
+29-Nov-2026 18:58:06.957 general: notice: compiled with OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+29-Nov-2026 18:58:06.957 general: notice: linked to OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+29-Nov-2026 18:58:06.957 general: notice: compiled with libuv version: 1.44.2
+29-Nov-2026 18:58:06.961 general: notice: linked to libuv version: 1.44.2
+29-Nov-2026 18:58:06.961 general: notice: compiled with libxml2 version: 2.9.14
+29-Nov-2026 18:58:06.961 general: notice: linked to libxml2 version: 20914
+29-Nov-2026 18:58:06.965 general: notice: compiled with json-c version: 0.16
+29-Nov-2026 18:58:06.965 general: notice: linked to json-c version: 0.16
+29-Nov-2026 18:58:06.965 general: notice: compiled with zlib version: 1.2.13
+29-Nov-2026 18:58:06.969 general: notice: linked to zlib version: 1.2.13
+29-Nov-2026 18:58:06.969 general: notice: ----------------------------------------------------
+29-Nov-2026 18:58:06.969 general: notice: BIND 9 is maintained by Internet Systems Consortium,
+29-Nov-2026 18:58:06.969 general: notice: Inc. (ISC), a non-profit 501(c)(3) public-benefit 
+29-Nov-2026 18:58:06.973 general: notice: corporation.  Support and training for BIND 9 are 
+29-Nov-2026 18:58:06.973 general: notice: available at https://www.isc.org/support
+29-Nov-2026 18:58:06.973 general: notice: ----------------------------------------------------
+29-Nov-2026 18:58:06.977 general: info: found 12 CPUs, using 12 worker threads
+29-Nov-2026 18:58:06.977 general: info: using 12 UDP listeners per interface
+29-Nov-2026 18:58:07.037 general: notice: DNSSEC algorithms: RSASHA1 NSEC3RSASHA1 RSASHA256 RSASHA512 ECDSAP256SHA256 ECDSAP384SHA384 ED25519 ED448
+29-Nov-2026 18:58:07.037 general: notice: DS algorithms: SHA-1 SHA-256 SHA-384
+29-Nov-2026 18:58:07.037 general: notice: HMAC algorithms: HMAC-MD5 HMAC-SHA1 HMAC-SHA224 HMAC-SHA256 HMAC-SHA384 HMAC-SHA512
+29-Nov-2026 18:58:07.037 general: notice: TKEY mode 2 support (Diffie-Hellman): yes
+29-Nov-2026 18:58:07.041 general: notice: TKEY mode 3 support (GSS-API): yes
+29-Nov-2026 18:58:07.053 general: info: the initial working directory is '/workspace'
+29-Nov-2026 18:58:07.053 general: info: loading configuration from '/workspace/testbed/named.conf.auth'
+29-Nov-2026 18:58:07.069 general: info: the working directory is now '/workspace/testbed'
+29-Nov-2026 18:58:07.073 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+29-Nov-2026 18:58:07.077 general: info: looking for GeoIP2 databases in '/usr/share/GeoIP'
+29-Nov-2026 18:58:07.077 general: info: using default UDP/IPv4 port range: [32768, 60999]
+29-Nov-2026 18:58:07.081 network: info: listening on IPv4 interface auth-eth0, 10.0.2.2#53
+29-Nov-2026 18:58:07.113 general: info: generating session key for dynamic DNS
+29-Nov-2026 18:58:07.121 general: info: sizing zone task pool based on 3 zones
+29-Nov-2026 18:58:07.169 general: info: set up managed keys zone for view _default, file 'managed-keys.bind'
+29-Nov-2026 18:58:07.201 general: info: configuring command channel from '/etc/bind/rndc.key'
+29-Nov-2026 18:58:07.201 config: error: open: /etc/bind/rndc.key: permission denied
+29-Nov-2026 18:58:07.205 general: notice: command channel listening on 127.0.0.1#953
+29-Nov-2026 19:10:58.409 general: notice: starting BIND 9.18.49-1~deb12u3-Debian (Extended Support Version) <id:>
+29-Nov-2026 19:10:58.417 general: notice: running on Linux x86_64 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026
+29-Nov-2026 19:10:58.417 general: notice: built with  '--build=x86_64-linux-gnu' '--prefix=/usr' '--includedir=${prefix}/include' '--mandir=${prefix}/share/man' '--infodir=${prefix}/share/info' '--sysconfdir=/etc' '--localstatedir=/var' '--disable-option-checking' '--disable-silent-rules' '--libdir=${prefix}/lib/x86_64-linux-gnu' '--runstatedir=/run' '--disable-maintainer-mode' '--disable-dependency-tracking' '--libdir=/usr/lib/x86_64-linux-gnu' '--sysconfdir=/etc/bind' '--with-python=python3' '--localstatedir=/' '--enable-threads' '--enable-largefile' '--with-libtool' '--enable-shared' '--disable-static' '--with-gost=no' '--with-openssl=/usr' '--with-gssapi=yes' '--with-libidn2' '--with-json-c' '--with-lmdb=/usr' '--with-gnu-ld' '--with-maxminddb' '--with-atf=no' '--enable-ipv6' '--enable-rrl' '--enable-filter-aaaa' '--disable-native-pkcs11' '--enable-dnstap' 'build_alias=x86_64-linux-gnu' 'CFLAGS=-g -O2 -ffile-prefix-map=/build/reproducible-path/bind9-9.18.49=. -fstack-protector-strong -Wformat -Werror=format-security -fno-strict-aliasing -fno-delete-null-pointer-checks -DNO_VERSION_DATE -DDIG_SIGCHASE' 'LDFLAGS=-Wl,-z,relro -Wl,-z,now' 'CPPFLAGS=-Wdate-time -D_FORTIFY_SOURCE=2'
+29-Nov-2026 19:10:58.417 general: notice: running as: named -4 -c testbed/named.conf.auth -L testbed/logs/named-auth.log
+29-Nov-2026 19:10:58.421 general: notice: compiled by GCC 12.2.0
+29-Nov-2026 19:10:58.421 general: notice: compiled with OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+29-Nov-2026 19:10:58.421 general: notice: linked to OpenSSL version: OpenSSL 3.0.22 25 Aug 2026
+29-Nov-2026 19:10:58.425 general: notice: compiled with libuv version: 1.44.2
+29-Nov-2026 19:10:58.425 general: notice: linked to libuv version: 1.44.2
+29-Nov-2026 19:10:58.425 general: notice: compiled with libxml2 version: 2.9.14
+29-Nov-2026 19:10:58.425 general: notice: linked to libxml2 version: 20914
+29-Nov-2026 19:10:58.429 general: notice: compiled with json-c version: 0.16
+29-Nov-2026 19:10:58.429 general: notice: linked to json-c version: 0.16
+29-Nov-2026 19:10:58.429 general: notice: compiled with zlib version: 1.2.13
+29-Nov-2026 19:10:58.429 general: notice: linked to zlib version: 1.2.13
+29-Nov-2026 19:10:58.429 general: notice: ----------------------------------------------------
+29-Nov-2026 19:10:58.433 general: notice: BIND 9 is maintained by Internet Systems Consortium,
+29-Nov-2026 19:10:58.433 general: notice: Inc. (ISC), a non-profit 501(c)(3) public-benefit 
+29-Nov-2026 19:10:58.433 general: notice: corporation.  Support and training for BIND 9 are 
+29-Nov-2026 19:10:58.433 general: notice: available at https://www.isc.org/support
+29-Nov-2026 19:10:58.437 general: notice: ----------------------------------------------------
+29-Nov-2026 19:10:58.437 general: info: found 12 CPUs, using 12 worker threads
+29-Nov-2026 19:10:58.437 general: info: using 12 UDP listeners per interface
+29-Nov-2026 19:10:58.465 general: notice: DNSSEC algorithms: RSASHA1 NSEC3RSASHA1 RSASHA256 RSASHA512 ECDSAP256SHA256 ECDSAP384SHA384 ED25519 ED448
+29-Nov-2026 19:10:58.465 general: notice: DS algorithms: SHA-1 SHA-256 SHA-384
+29-Nov-2026 19:10:58.465 general: notice: HMAC algorithms: HMAC-MD5 HMAC-SHA1 HMAC-SHA224 HMAC-SHA256 HMAC-SHA384 HMAC-SHA512
+29-Nov-2026 19:10:58.465 general: notice: TKEY mode 2 support (Diffie-Hellman): yes
+29-Nov-2026 19:10:58.469 general: notice: TKEY mode 3 support (GSS-API): yes
+29-Nov-2026 19:10:58.473 general: info: the initial working directory is '/workspace'
+29-Nov-2026 19:10:58.477 general: info: loading configuration from '/workspace/testbed/named.conf.auth'
+29-Nov-2026 19:10:58.477 general: info: the working directory is now '/workspace/testbed'
+29-Nov-2026 19:10:58.481 general: info: reading built-in trust anchors from file '/etc/bind/bind.keys'
+29-Nov-2026 19:10:58.485 general: info: looking for GeoIP2 databases in '/usr/share/GeoIP'
+29-Nov-2026 19:10:58.485 general: info: using default UDP/IPv4 port range: [32768, 60999]
+29-Nov-2026 19:10:58.489 network: info: listening on IPv4 interface auth-eth0, 10.0.2.2#53
+29-Nov-2026 19:10:58.513 general: info: generating session key for dynamic DNS
+29-Nov-2026 19:10:58.517 general: info: sizing zone task pool based on 3 zones
+29-Nov-2026 19:10:58.549 general: info: set up managed keys zone for view _default, file 'managed-keys.bind'
+29-Nov-2026 19:10:58.577 general: info: configuring command channel from '/etc/bind/rndc.key'
+29-Nov-2026 19:10:58.577 config: error: open: /etc/bind/rndc.key: permission denied
+29-Nov-2026 19:10:58.581 general: notice: command channel listening on 127.0.0.1#953
